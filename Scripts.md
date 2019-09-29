@@ -35,9 +35,9 @@ A function that transforms the text between the opening and closing tags into an
 A function that transforms the text between the opening and closing tags into animated, shaky text.
 
 ### {color [num]} ... {/color}
-A function that colors the text between the opening and closing tags with the specific number from the current room's color palette (1 = first color in palette aka. the background color, 2 = second color in palette, etc).
+A function that colors the text between the opening and closing tags with the specific number from the current room's color palette (0 = background color, 1 = first foreground color, etc).
 
-### {position [top/cnter/bottom/fullscreen]} ... {/position}
+### {position [top/center/bottom/fullscreen]} ... {/position}
 A function that specifies where the dialog box should be shown on the screen.
 
 ## World
@@ -61,6 +61,9 @@ An expression that returns the name of the avatar.
 ### {move-avatar [room name] [x] [y]}
 A function that moves the avatar to the specific room and x, y position. If no room is specified, use the room they're already in.
 
+### {transform-avatar [sprite name]}
+A function that changes the appearance of the avatar to look like the given sprite.
+
 ## Sprite
 ### {sprite-room}
 An expression that returns the name of the room that the current sprite is in. (Only available in sprite scripts.)
@@ -79,6 +82,38 @@ An expression that returns "true" if the current sprite is a wall. (Only availab
 
 ### {sprite-item}
 An expression that returns "true" if the current sprite is an item. (Only available in sprite scripts.)
+
+### {move-sprite [x] [y]}
+### {move-sprite [room name] [x] [y]}
+A function that moves the current sprite to the specific room and x, y position. If no room is specified, use the room they're already in. (Only available in sprite scripts.)
+
+### {place-sprite [sprite name] [x] [y]}
+### {place-sprite [sprite name] [room name] [x] [y]}
+A function that adds a sprite to the given room at a specific x, y position. If no room is specified, use the room they're already in.
+
+### {transform-sprite [sprite name]}
+A function that changes the current sprite into the given sprite. (Only available in sprite scripts.)
+
+### {remove-sprite}
+A function that removes the current sprite from its current location. (Only available in sprite scripts.)
+
+### {set-sprite-color [num]}
+A function that changes the color palette index of the current sprite (0 = background color, 1 = first foreground color, etc). (Only available in sprite scripts.)
+
+### {set-sprite-wall [bool]}
+A function that changes whether the current sprite is a wall. (Only available in sprite scripts.)
+
+### {set-sprite-item [bool]}
+A function that changes whether the current sprite is an item. (Only available in sprite scripts.)
+
+## Room
+### {set-palette [palette name]}
+### {set-palette [room name] [palette name]}
+A function that sets the palette of the current or given room.
+
+### {set-music [music name]}
+### {set-music [room name] [music name]}
+A function that sets the music of the current or given room.
 
 ## Math
 ### {add [num] [num]}
@@ -127,10 +162,31 @@ An expression that returns "true" if any argument is true.
 ### {none-true [bool] [bool] ... [bool]}
 An expression that returns "true" if none of the arguments are true.
 
+### {if [bool]} ... {/if}
+A function that only displays the dialog (or run the functions) between the opening and closing tags if the first argument is true.
+
 ## Variables
 ### {var [variable name]}
 An expression that returns the value of a variable, if that variable has been set.
 
+### {set-var [variable name] [num/str/bool]}
+A function that sets the given variable to a new value (a number, string, or boolean).
+
+### {inc-var [variable name]}
+A function that increments the given variable (adds one to its value, if it's a number). Optionally, you can add a second argument to increment by a larger number.
+
+### {dec-var [variable name]}
+A function that decrements the given variable (subtracts one from its value, if it's a number). Optionally, you can add a second argument to decrement by a larger number.
+
 ## Items
 ### {item-count [item name]}
 An expression that returns the number of items in the player's inventory.
+
+### {set-item-count [item name] [num]}
+A function that sets the number of the given item in the player's inventory (minimum 0).
+
+### {inc-item-count [item name]}
+A function that adds one of the given item to the player's inventory. Optionally, you can add a second argument to add more than one item at a time.
+
+### {dec-item-count [item name]}
+A function that removes one of the given item to the player's inventory (down to 0). Optionally, you can add a second argument to add more than one item at a time.

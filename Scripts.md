@@ -3,21 +3,43 @@
 Returns some value, that can be inserted into the dialog text or used as an argument in another function or expression. Think of this as the verb of a sentence.
 
 ### function
-Performs some action in the game. Functions don't return values, so they won't show up in dialog, and you can't use them as arguments in other functions or expressions. Like an expression, you can think of this as the verb of a sentence.
+Performs some action in the game or affects the dialog. Functions don't return values though, so you can't use them as arguments in other functions or expressions. Like an expression, you can think of this as the verb of a sentence.
 
 ### argument
 A bit of information you give to an expression or function to tell it what to do. Think of these as the subjects and objects of a sentence.
 
 ### num
-An integer (no floats/decimals) or an expression that returns a number
+An integer (no floats/decimals) or an expression that returns a number.
 
 ### str
-A string/bit of text (cannot contain spaces) or an expression that returns a string
+A string/bit of text (cannot contain spaces) or an expression that returns a string.
 
 ### bool
-A boolean ("true" or "false") or an expression that returns a boolean
+A boolean ("true" or "false") or an expression that returns a boolean.
 
 # Expressions and Functions
+## Dialog
+### [some text]
+If you write plain text into the script box, it will show up as dialog in the game.
+
+### {b}
+A function that inserts a line break.
+
+### {p}
+A function that inserts a page break.
+
+### {wavy} ... {/wavy}
+A function that transforms the text between the opening and closing tags into animated, wavy text.
+
+### {shaky} ... {/shaky}
+A function that transforms the text between the opening and closing tags into animated, shaky text.
+
+### {color [num]} ... {/color}
+A function that colors the text between the opening and closing tags with the specific number from the current room's color palette (1 = first color in palette aka. the background color, 2 = second color in palette, etc).
+
+### {position [top/cnter/bottom/fullscreen]} ... {/position}
+A function that specifies where the dialog box should be shown on the screen.
+
 ## World
 ### {world-name}
 An expression that returns the world's name.
@@ -34,6 +56,10 @@ An expression that returns the y position (row number) of the avatar
 
 ### {avatar-name}
 An expression that returns the name of the avatar.
+
+### {move-avatar [x] [y]}
+### {move-avatar [room name] [x] [y]}
+A function that moves the avatar to the specific room and x, y position. If no room is specified, use the room they're already in.
 
 ## Sprite
 ### {sprite-room}

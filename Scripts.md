@@ -29,8 +29,8 @@ A function that inserts a line break.
 A function that inserts a page break.
 
 ### {wavy} ... {/wavy}
+_{wavy}whoa so cool!{/wavy}_  
 A function that transforms the text between the opening and closing tags into animated, wavy text.
-example: _{wavy}whoa so cool!{/wavy}_
 
 ### {shaky} ... {/shaky}
 A function that transforms the text between the opening and closing tags into animated, shaky text.

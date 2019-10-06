@@ -25,30 +25,44 @@ If you write plain text into the script box, it will show up as dialog in the ga
 ### {b}
 A function that inserts a line break.
 
+Example: `line one{b}line two`
+
 ### {p}
 A function that inserts a page break.
+
+Example: `page one{p}page two`
 
 ### {wavy} ... {/wavy}
 A function that transforms the text between the opening and closing tags into animated, wavy text.
 
-_{wavy}whoa so cool!{/wavy}_
+Example: `{wavy}whoa so cool!{/wavy}`
 
 ### {shaky} ... {/shaky}
 A function that transforms the text between the opening and closing tags into animated, shaky text.
 
+Example: `{shaky}spooky scary skeletons{/shaky}`
+
 ### {color [num]} ... {/color}
 A function that colors the text between the opening and closing tags with the specific number from the current room's color palette (0 = background color, 1 = first foreground color, etc).
 
+Example: `{color 1}some colorful text{/color}`
+
 ### {position [top/center/bottom/fullscreen]} ... {/position}
 A function that specifies where the dialog box should be shown on the screen.
+
+Example: `{position center}a dialog box in the middle of the screen{/position}`
+
+Example: `{position fullscreen}a full-screen title card{/position}`
 
 ## World
 ### {world-name}
 An expression that returns the world's name.
 
+Example: `welcome to the world of {world-name}`
+
 ## Avatar
-### {avatar-room}
-An expression that returns the name of the room that the avatar is in.
+### {avatar-name}
+An expression that returns the name of the avatar.
 
 ### {avatar-x}
 An expression that returns the x position (column number) of the avatar.
@@ -56,11 +70,7 @@ An expression that returns the x position (column number) of the avatar.
 ### {avatar-y}
 An expression that returns the y position (row number) of the avatar
 
-### {avatar-name}
-An expression that returns the name of the avatar.
-
-### {move-avatar [x] [y]}
-### {move-avatar [room name] [x] [y]}
+### {move-avatar [optional: room name] [x] [y]}
 A function that moves the avatar to the specific room and x, y position. If no room is specified, use the room they're already in.
 
 ### {transform-avatar [sprite name]}
@@ -120,20 +130,32 @@ A function that sets the music of the current or given room.
 ### {add [num] [num]}
 An expression that adds the arguments together.
 
+Example: `{add 5 4} is equal to 9`
+
 ### {sub [num] [num]}
 An expression that subtracts the second argument from the first argument.
+
+Example: `{sub 5 4} is equal to 1`
 
 ### {mul [num] [num]}
 An expression that multiplies the arguments together.
 
+Example: `{mul 5 4} is equal to 20`
+
 ### {div [num] [num]}
 An expression that divides the first argument by the second argument.
+
+Example: `{mul 20 4} is equal to 5`
 
 ### {mod [num] [num]}
 An expression that returns the first argument modulo the second argument.
 
+Example: `{mul 5 4} is equal to 1`
+
 ### {random [num] [num]}
 An expression that returns a random number between the first and second argument (inclusive).
+
+Example: `{random 1 4} could be 1, 2, 3, or 4`
 
 ## Comparison & Logic
 ### {eq [num/str] [num/str]}

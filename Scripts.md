@@ -30,6 +30,7 @@ A function that inserts a page break.
 
 ### {wavy} ... {/wavy}
 A function that transforms the text between the opening and closing tags into animated, wavy text.
+example: _{wavy}whoa so cool!{/wavy}_
 
 ### {shaky} ... {/shaky}
 A function that transforms the text between the opening and closing tags into animated, shaky text.
@@ -83,12 +84,10 @@ An expression that returns "true" if the current sprite is a wall. (Only availab
 ### {sprite-item}
 An expression that returns "true" if the current sprite is an item. (Only available in sprite scripts.)
 
-### {move-sprite [x] [y]}
-### {move-sprite [room name] [x] [y]}
+### {move-sprite [optional: room name] [x] [y]}
 A function that moves the current sprite to the specific room and x, y position. If no room is specified, use the room they're already in. (Only available in sprite scripts.)
 
-### {place-sprite [sprite name] [x] [y]}
-### {place-sprite [sprite name] [room name] [x] [y]}
+### {place-sprite [sprite name] [optional: room name] [x] [y]}
 A function that adds a sprite to the given room at a specific x, y position. If no room is specified, use the room they're already in.
 
 ### {transform-sprite [sprite name]}
@@ -107,12 +106,13 @@ A function that changes whether the current sprite is a wall. (Only available in
 A function that changes whether the current sprite is an item. (Only available in sprite scripts.)
 
 ## Room
-### {set-palette [palette name]}
-### {set-palette [room name] [palette name]}
+### {room-name}
+The name of the current room (ie. the room the avatar is in)
+
+### {set-palette [optional: room name] [palette name]}
 A function that sets the palette of the current or given room.
 
-### {set-music [music name]}
-### {set-music [room name] [music name]}
+### {set-music [optional: room name] [music name]}
 A function that sets the music of the current or given room.
 
 ## Math
@@ -185,8 +185,8 @@ An expression that returns the number of items in the player's inventory.
 ### {set-item-count [item name] [num]}
 A function that sets the number of the given item in the player's inventory (minimum 0).
 
-### {inc-item-count [item name]}
+### {inc-item-count [item name] [optional: num]}
 A function that adds one of the given item to the player's inventory. Optionally, you can add a second argument to add more than one item at a time.
 
-### {dec-item-count [item name]}
+### {dec-item-count [item name] [optional: num]}
 A function that removes one of the given item to the player's inventory (down to 0). Optionally, you can add a second argument to add more than one item at a time.

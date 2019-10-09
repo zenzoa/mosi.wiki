@@ -1,5 +1,5 @@
 # Name
-You can give your world a name. You don't have to, though!
+The name of your world.
 
 # Actions
 **Export:** Export the world as a mosi file or as plain text. (If you want to export your game in a playable form, open the Play Preview and hit the Share button.)

@@ -13,7 +13,7 @@ _Clear:_ Clear all rooms, leaving you with a blank slate.
 _Reset:_ Factory reset! Clears all rooms, deletes all sprites, palettes, and music, then generates a new world from scratch.
 
 ### Map
-The map of your game world. Select a room to edit it.
+The map of your game world. Select a [[room]] to edit it.
 
 ### Scripts
 Open up the script panel for the world.

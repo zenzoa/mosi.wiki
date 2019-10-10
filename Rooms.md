@@ -1,3 +1,5 @@
+A room is one part of the larger [[world]]. When the player moves off one edge of a room, they travel to the adjacent room. A room consists of a grid of tiles, each of which can contain one or more [[sprites]].
+
 ### Name
 The name of this room.
 
@@ -15,6 +17,8 @@ _Create GIF:_ Create an animated GIF of the room to download and share.
 
 ### Map
 Click to place the current [[sprite|sprites]] on the map. Click again to clear the tile.
+
+If a sprite is marked as transparent, you can place it on top of another sprite. Clicking again will clear all sprites from that tile.
 
 ### Scripts
 Open up the [[script|scripts]] panel for the room.

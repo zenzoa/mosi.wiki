@@ -1,20 +1,22 @@
+Scripts are little bits of dialog and behavior that happen when the player bumps into a [[sprite|sprites]], enters or leaves a [[room|rooms]], or starts the [[game|world]]. Any plain text you write in the script will be printed in a little dialog box in the game, but there are also special codes you can use to format the text, change features of rooms or sprites, or do something only when a certain condition is met (like collecting enough items).
+
 # Terms
-### expression
-Returns some value, that can be inserted into the dialog text or used as an argument in another function or expression. Think of this as the verb of a sentence.
+### Expression
+Returns some value, that can be inserted into the dialog text or used as an argument in another function or expression. Think of this as the verb of a sentence. Expressions are written with curly braces: `{sprite-name}`
 
-### function
-Performs some action in the game or affects the dialog. Functions don't return values though, so you can't use them as arguments in other functions or expressions. Like an expression, you can think of this as the verb of a sentence.
+### Function
+Performs some action in the game or affects the dialog. Functions don't return values though, so you can't use them as arguments in other functions or expressions. Like an expression, you can think of this as the verb of a sentence. Functions are also written with curly braces: `{remove-sprite}`
 
-### argument
-A bit of information you give to an expression or function to tell it what to do. Think of these as the subjects and objects of a sentence.
+### Argument
+A bit of information you give to an expression or function to tell it what to do. Think of these as the subjects and objects of a sentence. Arguments get written after the name of the expression/function, separated by spaces: `{move-avatar "room-1-2" 0 5}`
 
-### num
+### Num
 An integer (no floats/decimals) or an expression that returns a number.
 
-### str
-A string/bit of text or an expression that returns a string. If you want to include spaces, you must enclose the string in double-quotes.
+### Str
+A string/bit of text or an expression that returns a string. If you want to include spaces in your string (or you just feel like it) you can enclose it in double-quotes.
 
-### bool
+### Bool
 A boolean ("true" or "false") or an expression that returns a boolean.
 
 # Expressions and Functions

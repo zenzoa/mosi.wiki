@@ -15,7 +15,7 @@ In the [[world]] panel, you can give your world a name, set the world to wrap ar
 ### Create new characters
 In the [[sprites]] panel you can edit the existing avatar sprite, or the floor and wall tiles, and start adding new ones of your own. For example, you could create a friend for the player to talk to - create a new sprite, draw something on the canvas, and give it a [[script|scripts]] to say when the player bumps into them.
 
-### Share the game
+### Share your creation
 There's much more in Môsi to play around with, but when you're ready to share your game, you can return to the [[play]] panel and click the 'share' button in the upper-right corner. This will let you download the game as a stand-alone HTML file that you can upload to [itch.io](https://itch.io) or your own website.
 
 You can also create GIFs to share while in the panels for editing [[rooms]] and [[sprites]].

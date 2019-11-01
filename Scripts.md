@@ -213,9 +213,13 @@ Example: `{random 1 4} could be 1, 2, 3, or 4`
 
 ## Comparison & Logic
 ### {if [bool]} ... {/if}
-A function that only displays the dialog (or run the functions) between the opening and closing tags if the first argument is true.
+A function that only displays the dialog (or run the functions) between the opening and closing tags if the argument is true.
+
+You can also include an `{else}` in the middle to display or do something else if the argument is false.
 
 Example: `to be {if {eq 2 8}}or not to be{/if}`
+
+Example: `{if {lt {item-count crow} 10}} you need to befriend more crows {else} oh no... it's a murder! {/if}`
 
 ### {eq [num/str/bool] [num/str/bool]}
 An expression that returns "true" if the two arguments are equal to each other.

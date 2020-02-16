@@ -1,18 +1,5 @@
 You can compose the music that plays in the background of your game. Each [[room|rooms]] can have its own song, letting you set the mood for different areas.
 
-# Music List
-
-![music list screenshot](http://zenzoa.com/mosi-wiki/music-panel.png)
-
-### Import Button
-Import song from a mosimusic file or from plain text.
-
-### Add Button
-Add new song.
-
-### List of Songs
-Click on a song to open it up for editing.
-
 # Music Editor
 
 ![music editor Screenshot](http://zenzoa.com/mosi-wiki/music-panel.png)
@@ -44,3 +31,17 @@ Each row represents a different instrument/voice, and each column represents a b
 
 ### Notes
 There are ten notes available, five high notes and five low notes. They'll sound different depending on which instrument you're working with. Click a note to select it.
+
+# Music List
+
+![music list screenshot](http://zenzoa.com/mosi-wiki/music-list.png)
+
+### Import Button
+Import song from a mosimusic file or from plain text.
+
+### Add Button
+Add new song.
+
+### List of Songs
+Click on a song to open it up for editing.
+

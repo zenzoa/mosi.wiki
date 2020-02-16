@@ -4,10 +4,11 @@ You can compose the music that plays in the background of your game. Each [[room
 
 ![music list screenshot](http://zenzoa.com/mosi-wiki/music-panel.png)
 
-### Buttons
-_Import Music:_ Import song from a mosimusic file or from plain text.
+### Import Button
+Import song from a mosimusic file or from plain text.
 
-_Add Music:_ Add new song.
+### Add Button
+Add new song.
 
 ### List of Songs
 Click on a song to open it up for editing.
@@ -32,7 +33,7 @@ _Clear:_ Remove all notes from the song, leaving you with a blank slate.
 
 _Remove Song:_ Delete the song from the game.
 
-### Play/Pause
+### Play/Pause Button
 Plays (or pauses) the music. Secret tip: you can still edit while the music playing!
 
 ### Tempo

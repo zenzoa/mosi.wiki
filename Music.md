@@ -1,30 +1,36 @@
-You can compose the music that plays in the background of your game. Each [[room|rooms]] can have its own music track, letting you set the mood for different areas.
+You can compose the music that plays in the background of your game. Each [[room|rooms]] can have its own song, letting you set the mood for different areas.
 
 # Music List
 
-### Actions
-_Import:_ Import music from a mosimusic file or from plain text.
+![music list screenshot](http://zenzoa.com/mosi-wiki/music-panel.png)
 
-_Add:_ Add new music.
+### Buttons
+_Import Music:_ Import song from a mosimusic file or from plain text.
 
-### List of Music
-Click on a piece of music to open it up for editing.
+_Add Music:_ Add new song.
+
+### List of Songs
+Click on a song to open it up for editing.
 
 # Music Editor
 
+![music editor Screenshot](http://zenzoa.com/mosi-wiki/music-panel.png)
+
 ### Name
-The name of the music.
+The name of the song. Click to open the actions menu.
 
-### Actions
-_Duplicate:_ Create a copy of the sprite and open it for editing.
-
-_Remove:_ Delete the sprite from the game.
+#### Actions Menu
+_Rename:_ Rename the song.
 
 _Export:_ Export the sprite as a mosisprite file or as plain text.
 
-_Random:_ Randomize the music.
+_Randomize:_ Randomize the song.
 
-_Clear:_ Remove all notes from the music, leaving you with a blank slate.
+_Duplicate:_ Create a copy of the song and open it for editing.
+
+_Clear:_ Remove all notes from the song, leaving you with a blank slate.
+
+_Remove Song:_ Delete the song from the game.
 
 ### Play/Pause
 Plays (or pauses) the music. Secret tip: you can still edit while the music playing!
@@ -33,7 +39,7 @@ Plays (or pauses) the music. Secret tip: you can still edit while the music play
 Choose how fast the music plays, from slow to fast.
 
 ### Tracks
-Each row represents a different instrument/voice, and each column represents a beat. Click to select a note for editing, and click again to clear it.
+Each row represents a different instrument/voice, and each column represents a beat. Click to add the selected note to the track, click again to clear that note.
 
 ### Notes
-There are ten notes available, five high notes and five low notes. They'll sound different depending on which instrument you're working with.
+There are ten notes available, five high notes and five low notes. They'll sound different depending on which instrument you're working with. Click a note to select it.

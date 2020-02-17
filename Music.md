@@ -2,9 +2,9 @@ You can compose the music that plays in the background of your game. Each [[room
 
 # Music Editor
 
-![music editor Screenshot](http://zenzoa.com/mosi-wiki/music-panel.png)
+![music editor screenshot](http://zenzoa.com/mosi-wiki/music-panel.png)
 
-### Name
+### Name Button
 The name of the song. Click to open the actions menu.
 
 #### Actions Menu
@@ -42,6 +42,6 @@ Import song from a mosimusic file or from plain text.
 ### Add Button
 Add new song.
 
-### List of Songs
+### Songs
 Click on a song to open it up for editing.
 

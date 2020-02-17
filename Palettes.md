@@ -37,5 +37,5 @@ Import a palette from a mosipalette file or from plain text.
 ### Add Button
 Add a new palette.
 
-### Palette List
+### Palettes
 Click on a palette to open it up for editing.

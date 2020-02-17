@@ -4,7 +4,7 @@ Each [[room|rooms]] can have its own color palette, containing one color for the
 
 ![palette editor screenshot](http://zenzoa.com/mosi-wiki/palette-panel.png)
 
-### Name
+### Name Button
 The name of the palette. Click to open the actions menu.
 
 #### Actions Menu

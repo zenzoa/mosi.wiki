@@ -10,7 +10,7 @@ The name of the song. Click to open the actions menu.
 #### Actions Menu
 _Rename:_ Rename the song.
 
-_Export:_ Export the sprite as a mosisprite file or as plain text.
+_Export:_ Export the sprite as a mosimusic file or as plain text.
 
 _Randomize:_ Randomize the song.
 

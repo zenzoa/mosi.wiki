@@ -166,6 +166,11 @@ The name of the current [[room|rooms]] (ie. the room the avatar is in)
 
 Example: `this is room {room-name}`
 
+### {empty [x] [y]}
+An expression that returns whether there is a sprite at the given location.
+
+Example: `{if {is-empty 5 8}}{place-sprite teacup 5 8}{/if}`
+
 ### {set-palette [optional: room name] [palette name]}
 A function that sets the [[palette|palettes]] of the current or given [[room|rooms]].
 
@@ -317,3 +322,27 @@ A function that removes one of the given item to the player's inventory (down to
 Example: `{dec-var teacup}`
 
 Example: `{dec-var teacup 5}`
+
+## Selecting Sprites
+### {pick [sprite expression]} ... {/pick}
+A function that changes which sprite is targeted for functions and expressions like "remove-sprite" and "sprite-name". If the sprite expression refers to multiple sprites, the contents of this expression are run for every sprite in that list.
+
+### {sprite-at [x] [y]}
+An expression that returns the sprite(s) at the given coordinates in the current room.
+
+Example: `{pick {sprite-at 3 4}}{remove-sprite}{/pick}`
+
+### {sprites-in-room}
+An expression that returns all sprites in the current room.
+
+Example: `{pick {sprites-in-room}}{if {sprite-wall}}{remove-sprite}{/if}{/pick}`
+
+### {sprites-named [sprite name]}
+An expression that returns all sprites in the current room with the given name.
+
+Example: `{pick {sprites-named bud}}{transform-sprite flower}{/pick}`
+
+### {neighbors}
+An expression that returns all sprites adjacent to the current sprite.
+
+Example: `{pick {neighbors}}hello, {sprite-name}! {/pick}`

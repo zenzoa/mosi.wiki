@@ -1,5 +1,17 @@
 Scripts are little bits of dialog and behavior that happen when the player bumps into a [[sprite|sprites]], enters or leaves a [[room|rooms]], or starts the [[game|world]]. Any plain text you write in the script will be printed in a little dialog box in the game, but there are also special codes you can use to format the text, change features of rooms or sprites, or do something only when a certain condition is met (like collecting enough items).
 
+Jump to scripts for...
+- [Dialog](#dialog)
+- [World](#world)
+- [Avatar](#avatar)
+- [Sprite](#sprite)
+- [Room](#room)
+- [Math](#math)
+- [Comparison & Logic](#comparison--logic)
+- [Variables](#variables)
+- [Items](#items)
+- [Selecting Sprites](#selecting-sprites)
+
 # Terms
 ### Expression
 Returns some value, that can be inserted into the dialog text or used as an argument in another function or expression. Think of this as the verb of a sentence. Expressions are written with curly braces: `{sprite-name}`
@@ -20,6 +32,7 @@ A string/bit of text or an expression that returns a string. If you want to incl
 A boolean ("true" or "false") or an expression that returns a boolean.
 
 # Expressions and Functions
+
 ## Dialog
 ### [some text]
 If you write plain text into the script box, it will show up as dialog in the game.
@@ -55,6 +68,11 @@ A function that specifies where the dialog box should be shown on the screen.
 Example: `{position center}a dialog box in the middle of the screen{/position}`
 
 Example: `{position fullscreen}a full-screen title card{/position}`
+
+### {delay [num]}
+A function that waits a number of frames before continuing with the script.
+
+Example: `huh...{delay 5} I didn't think that would work`
 
 ## World
 ### {world-name}

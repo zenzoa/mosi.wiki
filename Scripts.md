@@ -235,7 +235,7 @@ An expression that returns a random number between the first and second argument
 Example: `{random 1 4} could be 1, 2, 3, or 4`
 
 ## Comparison & Logic
-### {if [bool]} ... {/if}
+### {if [bool]} ... {else} ... {/if}
 A function that only displays the dialog (or run the functions) between the opening and closing tags if the argument is true.
 
 You can also include an `{else}` in the middle to display or do something else if the argument is false.
